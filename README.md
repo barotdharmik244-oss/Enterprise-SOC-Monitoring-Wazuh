@@ -2,11 +2,15 @@
 
 
 
-A Security Operations Center (SOC) project built using Wazuh SIEM for centralized log management, threat detection, incident investigation, and endpoint monitoring.
+\## Overview
 
 
 
-\## Features
+This project demonstrates the implementation of a Security Operations Center (SOC) using Wazuh SIEM. It provides centralized log collection, threat detection, endpoint monitoring, file integrity monitoring, vulnerability detection, and incident investigation.
+
+
+
+\## Project Architecture
 
 
 
@@ -14,15 +18,35 @@ A Security Operations Center (SOC) project built using Wazuh SIEM for centralize
 
 \- Wazuh Dashboard
 
-\- Windows Agent
+\- Wazuh Indexer
 
-\- File Integrity Monitoring
+\- Windows 11 Endpoint
+
+\- Ubuntu 22.04 Server
+
+\- VMware Workstation
+
+
+
+\## Features
+
+
+
+\- Centralized Log Management
+
+\- File Integrity Monitoring (FIM)
 
 \- Authentication Monitoring
 
+\- Failed Login Detection
+
+\- Endpoint Monitoring
+
 \- Threat Hunting
 
-\- Vulnerability Detection
+\- Security Event Correlation
+
+\- Incident Investigation
 
 
 
@@ -30,13 +54,49 @@ A Security Operations Center (SOC) project built using Wazuh SIEM for centralize
 
 
 
-\- Ubuntu 22.04
+\- Ubuntu Server 22.04 LTS
 
-\- Wazuh
+\- Wazuh 4.x
 
 \- Windows 11
 
-\- VMware
+\- VMware Workstation
 
 \- OpenSearch
+
+\- Git \& GitHub
+
+
+
+\## Current Progress
+
+
+
+\- \[x] Ubuntu Server Installation
+
+\- \[x] Wazuh Installation
+
+\- \[x] Windows Agent Deployment
+
+\- \[x] File Integrity Monitoring
+
+\- \[x] Failed Login Detection
+
+\- \[ ] User Creation Detection
+
+\- \[ ] PowerShell Monitoring
+
+\- \[ ] USB Monitoring
+
+\- \[ ] Vulnerability Detection
+
+\- \[ ] MITRE ATT\&CK Mapping
+
+
+
+\## Author
+
+
+
+Dharmik Barot
 
