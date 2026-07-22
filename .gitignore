@@ -1,0 +1,9 @@
+*.log
+*.tmp
+*.bak
+*.zip
+*.7z
+*.iso
+.env
+.vscode/
+__pycache__/
